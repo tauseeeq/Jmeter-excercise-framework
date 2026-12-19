@@ -1,0 +1,12 @@
+# JMeter run logs (results.jtl and results/html are kept as the published results)
+*.log
+jmeter.log
+results/jmeter.log
+
+# written by listeners when a filename is set in the GUI
+summary_results.jtl
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/

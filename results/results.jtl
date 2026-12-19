@@ -1,0 +1,38 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1797692279140,1234,Create Account,200,OK,Signup API 1-1,text,true,,811,563,3,10,https://automationexercise.com/api/createAccount,1234,0,236
+1797692279188,1229,Create Account,200,OK,Signup API 1-2,text,true,,813,563,3,10,https://automationexercise.com/api/createAccount,1229,0,189
+1797692279297,1179,Create user for login test,200,OK,Login API 2-1,text,true,,902,542,3,8,https://automationexercise.com/api/createAccount,1179,0,81
+1797692278894,1476,Login page,200,OK,Website Checkout Flow (bonus) 4-1,text,true,,7735,212,1,10,https://automationexercise.com/login,1474,0,483
+1797692279416,1163,Create user for login test,200,OK,Login API 2-2,text,true,,910,542,3,8,https://automationexercise.com/api/createAccount,1163,0,143
+1797692280208,915,Create user for login test,200,OK,Login API 2-3,text,true,,908,542,3,8,https://automationexercise.com/api/createAccount,915,0,65
+1797692280479,696,Signup - name and email,200,OK,Website Checkout Flow (bonus) 4-1,text,true,,20087,556,1,8,https://automationexercise.com/signup,694,0,0
+1797692280850,355,Verify Login - valid,200,OK,Login API 2-1,text,true,,921,278,3,8,https://automationexercise.com/api/verifyLogin,354,0,0
+1797692280946,347,Verify Login - valid,200,OK,Login API 2-2,text,true,,916,278,3,8,https://automationexercise.com/api/verifyLogin,347,0,0
+1797692280325,1030,Create Account,200,OK,Signup API 1-3,text,true,,821,563,1,8,https://automationexercise.com/api/createAccount,1029,0,67
+1797692281406,502,Verify Login - valid,200,OK,Login API 2-3,text,true,,925,278,3,7,https://automationexercise.com/api/verifyLogin,502,0,0
+1797692281571,465,Verify Login - invalid,200,OK,Login API 2-1,text,true,,920,275,3,7,https://automationexercise.com/api/verifyLogin,465,0,0
+1797692281784,338,Verify Login - invalid,200,OK,Login API 2-2,text,true,,916,275,2,6,https://automationexercise.com/api/verifyLogin,338,0,0
+1797692281188,1043,Signup - account details,200,OK,Website Checkout Flow (bonus) 4-1,text,true,,7854,1161,1,5,https://automationexercise.com/account_created,709,0,0
+1797692281188,709,Signup - account details-0,302,Found,Website Checkout Flow (bonus) 4-1,text,true,,1019,811,1,5,https://automationexercise.com/signup,709,0,0
+1797692281899,332,Signup - account details-1,200,OK,Website Checkout Flow (bonus) 4-1,text,true,,6835,350,1,5,https://automationexercise.com/account_created,332,0,0
+1797692277932,3036,Add two products to cart,200,"Number of samples in transaction : 4, number of failing samples : 0",Add To Cart Flow 3-1,,true,,66547,943,3,5,null,0,1570,752
+1797692278610,1902,Home page,200,OK,Add To Cart Flow 3-1,text,true,,53383,125,3,8,https://automationexercise.com/,1894,0,752
+1797692280778,414,Add Blue Top,200,OK,Add To Cart Flow 3-1,text,true,,977,256,3,8,https://automationexercise.com/add_to_cart/1,414,0,0
+1797692281547,391,Add Men Tshirt,200,OK,Add To Cart Flow 3-1,text,true,,985,300,3,7,https://automationexercise.com/add_to_cart/2,391,0,0
+1797692282207,329,View Cart,200,OK,Add To Cart Flow 3-1,text,true,,11202,262,3,5,https://automationexercise.com/view_cart,327,0,0
+1797692282232,332,Add to cart,200,OK,Website Checkout Flow (bonus) 4-1,text,true,,839,348,1,4,https://automationexercise.com/add_to_cart/1,332,0,0
+1797692282407,361,Verify Login - invalid,200,OK,Login API 2-3,text,true,,922,275,1,4,https://automationexercise.com/api/verifyLogin,361,0,0
+1797692279931,1666,Add two products to cart,200,"Number of samples in transaction : 4, number of failing samples : 0",Add To Cart Flow 3-3,,true,,66544,943,2,3,null,0,1268,64
+1797692280162,525,Home page,200,OK,Add To Cart Flow 3-3,text,true,,53382,125,3,8,https://automationexercise.com/,516,0,64
+1797692280971,395,Add Blue Top,200,OK,Add To Cart Flow 3-3,text,true,,983,256,3,7,https://automationexercise.com/add_to_cart/1,395,0,0
+1797692281786,332,Add Men Tshirt,200,OK,Add To Cart Flow 3-3,text,true,,979,300,3,6,https://automationexercise.com/add_to_cart/2,332,0,0
+1797692282450,414,View Cart,200,OK,Add To Cart Flow 3-3,text,true,,11200,262,2,3,https://automationexercise.com/view_cart,412,0,0
+1797692282565,409,Checkout page,200,OK,Website Checkout Flow (bonus) 4-1,text,true,,10344,343,1,2,https://automationexercise.com/checkout,407,0,0
+1797692278933,3182,Add two products to cart,200,"Number of samples in transaction : 4, number of failing samples : 0",Add To Cart Flow 3-2,,true,,66577,943,1,2,null,0,1613,178
+1797692279347,1968,Home page,200,OK,Add To Cart Flow 3-2,text,true,,53389,125,3,8,https://automationexercise.com/,1937,0,178
+1797692281685,364,Add Blue Top,200,OK,Add To Cart Flow 3-2,text,true,,991,256,3,6,https://automationexercise.com/add_to_cart/1,364,0,0
+1797692282514,452,Add Men Tshirt,200,OK,Add To Cart Flow 3-2,text,true,,991,300,1,2,https://automationexercise.com/add_to_cart/2,452,0,0
+1797692283329,398,View Cart,200,OK,Add To Cart Flow 3-2,text,true,,11206,262,1,2,https://automationexercise.com/view_cart,396,0,0
+1797692282978,1871,Place order,200,OK,Website Checkout Flow (bonus) 4-1,text,true,,7845,956,1,1,https://automationexercise.com/payment_done/500,1461,0,0
+1797692282978,1461,Place order-0,302,Found,Website Checkout Flow (bonus) 4-1,text,true,,883,605,1,1,https://automationexercise.com/payment,1461,0,0
+1797692284439,410,Place order-1,200,OK,Website Checkout Flow (bonus) 4-1,text,true,,6962,351,1,1,https://automationexercise.com/payment_done/500,409,0,0
